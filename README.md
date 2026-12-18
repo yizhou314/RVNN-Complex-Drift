@@ -3,7 +3,7 @@ Code and LaTeX source for the paper of the same title, written as the final proj
 
 Yi Zhou
 
-A complex-valued CNN (CVNN) can be viewed as a real-valued CNN (RVNN) whose $2\times2$ weight blocks are constrained to the complex-linear subspace $S = \operatorname{span}\{I, J\}$. This repository trains a CVNN and an unconstrained RVNN on CIFAR-10 lifted to complex values with Gabor filters, and measures whether, and why, the RVNN's weights drift toward $S$. Drift is measured layer by layer with the gauge-fixed layer complex-linearity $\mathcal{L}_{\mathrm{gf}}$, relative to each network's own initialization.
+A complex-valued CNN (CVNN) can be viewed as a real-valued CNN (RVNN) whose $2\times2$ weight blocks are constrained to the complex-linear subspace $S = \text{span}\{I, J\}$. This repository trains a CVNN and an unconstrained RVNN on CIFAR-10 lifted to complex values with Gabor filters, and measures whether, and why, the RVNN's weights drift toward $S$. Drift is measured layer by layer with the gauge-fixed layer complex-linearity $\mathcal{L}_{\mathrm{gf}}$, relative to each network's own initialization.
 
 ## Contents
 
